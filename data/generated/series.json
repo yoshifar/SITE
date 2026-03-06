@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "genesis-literary-readings",
+    "title": "קריאות ספרותיות בספר בראשית",
+    "description": "סדרה המדגימה קריאה ספרותית צמודה בסיפורים מרכזיים בספר בראשית.",
+    "source": "YouTube",
+    "sourceUrl": "https://www.youtube.com/",
+    "primaryBookSlug": "genesis"
+  },
+  {
+    "slug": "kinghip-in-1-samuel",
+    "title": "המלוכה בשמואל א׳",
+    "description": "סדרת שיעורים על בקשת המלך, דמות שמואל, שאול ועליית דוד.",
+    "source": "תורת הר עציון",
+    "sourceUrl": "https://www.etzion.org.il/",
+    "primaryBookSlug": "1-samuel"
+  }
+]

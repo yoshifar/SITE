@@ -1,0 +1,22 @@
+[
+  {
+    "name": "אתר התנ\"ך של הרצוג",
+    "list_url": "https://www.herzog.ac.il/",
+    "item_selector": "article",
+    "title_selector": "h2, h3, .title",
+    "href_selector": "a",
+    "summary_selector": "p",
+    "default_type": "article",
+    "default_book_slug": ""
+  },
+  {
+    "name": "תורת הר עציון",
+    "list_url": "https://www.etzion.org.il/",
+    "item_selector": "article",
+    "title_selector": "h2, h3, .title",
+    "href_selector": "a",
+    "summary_selector": "p",
+    "default_type": "video",
+    "default_book_slug": ""
+  }
+]

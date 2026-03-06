@@ -1,0 +1,34 @@
+[
+  {
+    "slug": "genesis",
+    "nameHe": "בראשית",
+    "nameEn": "Genesis",
+    "canonSection": "torah",
+    "order": 1,
+    "summary": "שיעורים, מאמרים וקריאות ספרותיות על ספר בראשית."
+  },
+  {
+    "slug": "exodus",
+    "nameHe": "שמות",
+    "nameEn": "Exodus",
+    "canonSection": "torah",
+    "order": 2,
+    "summary": "תכנים על יציאת מצרים, מעמד סיני, משה והברית."
+  },
+  {
+    "slug": "1-samuel",
+    "nameHe": "שמואל א׳",
+    "nameEn": "1 Samuel",
+    "canonSection": "prophets",
+    "order": 9,
+    "summary": "חומרים על שמואל, שאול, דוד והתהוות המלוכה בישראל."
+  },
+  {
+    "slug": "psalms",
+    "nameHe": "תהלים",
+    "nameEn": "Psalms",
+    "canonSection": "writings",
+    "order": 27,
+    "summary": "שיעורים ומאמרים על מזמורים, מבנים וסוגיות ספרותיות בתהלים."
+  }
+]

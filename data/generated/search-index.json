@@ -1,0 +1,95 @@
+[
+  {
+    "slug": "akedat-yitzhak-literary-reading",
+    "title": "עקדת יצחק - קריאה ספרותית",
+    "summary": "עיון ספרותי במבנה הסיפור, בקצב, במתח ובמשמעותו של בראשית כ\"ב.",
+    "url": "/items/akedat-yitzhak-literary-reading/",
+    "bookSlug": "genesis",
+    "type": "video",
+    "source": "YouTube",
+    "seriesSlug": "genesis-literary-readings",
+    "tags": [
+      "עקדת יצחק",
+      "ספרות המקרא",
+      "אברהם"
+    ],
+    "body": "בראשית כב עקדת יצחק אברהם קריאה ספרותית מבנה מתח"
+  },
+  {
+    "slug": "hagar-flight-study",
+    "title": "בריחת הגר ופגישתה עם מלאך ה׳",
+    "summary": "עיון מחקרי וספרותי במחצית השנייה של בראשית ט\"ז.",
+    "url": "/items/hagar-flight-study/",
+    "bookSlug": "genesis",
+    "type": "article",
+    "source": "אתר התנ\"ך של הרצוג",
+    "tags": [
+      "הגר",
+      "ספרות המקרא",
+      "מלאך ה׳"
+    ],
+    "body": "בראשית טז הגר מלאך ה קריאה ספרותית מחקר"
+  },
+  {
+    "slug": "request-for-a-king-1-samuel-8",
+    "title": "בקשת המלך בשמואל א׳ ח׳",
+    "summary": "על המחלוקת בין העם, שמואל וה׳ סביב שאלת המלוכה.",
+    "url": "/items/request-for-a-king-1-samuel-8/",
+    "bookSlug": "1-samuel",
+    "type": "video",
+    "source": "תורת הר עציון",
+    "seriesSlug": "kinghip-in-1-samuel",
+    "tags": [
+      "מלוכה",
+      "שמואל",
+      "שאול"
+    ],
+    "body": "שמואל א ח בקשת המלך מלוכה שאול שמואל"
+  },
+  {
+    "slug": "saul-and-david-literary-turn",
+    "title": "שאול ודוד - נקודת המפנה הסיפורית",
+    "summary": "על המעבר משאול לדוד כנקודת שבר מרכזית בספר שמואל א׳.",
+    "url": "/items/saul-and-david-literary-turn/",
+    "bookSlug": "1-samuel",
+    "type": "video",
+    "source": "YouTube",
+    "seriesSlug": "kinghip-in-1-samuel",
+    "tags": [
+      "שאול",
+      "דוד",
+      "מלוכה"
+    ],
+    "body": "שמואל א טז שאול דוד נקודת מפנה מלוכה"
+  },
+  {
+    "slug": "psalm-145-structure",
+    "title": "תהלים קמ\"ה - מבנה, מסורה ואקרוסטיכון",
+    "summary": "שילוב בין קריאה ספרותית לבין שאלות מסורה ונוסח במזמור קמ\"ה.",
+    "url": "/items/psalm-145-structure/",
+    "bookSlug": "psalms",
+    "type": "video",
+    "source": "YouTube",
+    "tags": [
+      "תהלים",
+      "המסורה",
+      "ביקורת הנוסח"
+    ],
+    "body": "תהלים קמה מסורה נוסח אקרוסטיכון"
+  },
+  {
+    "slug": "moses-priesthood-and-prophecy",
+    "title": "משה, כהונה ונבואה בספר שמות",
+    "summary": "עיון ביחסי הנבואה והכהונה לאור סיפורי משה ובניית המשכן.",
+    "url": "/items/moses-priesthood-and-prophecy/",
+    "bookSlug": "exodus",
+    "type": "article",
+    "source": "אתר התנ\"ך של הרצוג",
+    "tags": [
+      "משה",
+      "כהונה",
+      "נבואה"
+    ],
+    "body": "שמות משה כהונה נבואה משכן אהרן"
+  }
+]
