@@ -1,28 +1,27 @@
 [
   {
-    "slug": "akedat-yitzhak-literary-reading",
-    "title": "עקדת יצחק - קריאה ספרותית",
-    "summary": "עיון ספרותי במבנה הסיפור, בקצב, במתח ובמשמעותו של בראשית כ\"ב.",
-    "source": "YouTube",
-    "sourceUrl": "https://www.youtube.com/",
-    "embedUrl": "https://www.youtube.com/embed/dQw4w9WgXcQ",
+    "slug": "request-for-a-king-1-samuel-8",
+    "title": "בקשת המלך בשמואל א׳ ח׳",
+    "summary": "על המחלוקת בין העם, שמואל וה׳ סביב שאלת המלוכה.",
+    "source": "תורת הר עציון",
+    "sourceUrl": "https://www.etzion.org.il/",
     "contentType": "video",
     "language": "he",
-    "publishedAt": "2025-05-01",
-    "durationSeconds": 3120,
+    "publishedAt": "2024-11-20",
+    "durationSeconds": 2840,
     "lecturer": "יושי פרג'ון",
-    "primaryBookSlug": "genesis",
-    "seriesSlug": "genesis-literary-readings",
-    "seriesOrder": 3,
+    "primaryBookSlug": "1-samuel",
+    "seriesSlug": "kinghip-in-1-samuel",
+    "seriesOrder": 1,
     "chapterRefs": [
-      "בראשית כב"
+      "שמואל א ח"
     ],
     "tags": [
-      "עקדת יצחק",
-      "ספרות המקרא",
-      "אברהם"
+      "מלוכה",
+      "שמואל",
+      "שאול"
     ],
-    "transcriptExcerpt": "השיעור מדגים כיצד העיכובים והחזרות בונים את המתח בסיפור."
+    "transcriptExcerpt": "הפרק מציג שלוש עמדות שונות ביחס להקמת המלוכה בישראל."
   },
   {
     "slug": "hagar-flight-study",
@@ -46,28 +45,51 @@
     "transcriptExcerpt": "העיון בוחן את נקודת המבט של הגר ואת תפקיד הקריאה בשם."
   },
   {
-    "slug": "request-for-a-king-1-samuel-8",
-    "title": "בקשת המלך בשמואל א׳ ח׳",
-    "summary": "על המחלוקת בין העם, שמואל וה׳ סביב שאלת המלוכה.",
-    "source": "תורת הר עציון",
-    "sourceUrl": "https://www.etzion.org.il/",
-    "contentType": "video",
+    "slug": "moses-priesthood-and-prophecy",
+    "title": "משה, כהונה ונבואה בספר שמות",
+    "summary": "עיון ביחסי הנבואה והכהונה לאור סיפורי משה ובניית המשכן.",
+    "source": "אתר התנ\"ך של הרצוג",
+    "sourceUrl": "https://www.herzog.ac.il/",
+    "contentType": "article",
     "language": "he",
-    "publishedAt": "2024-11-20",
-    "durationSeconds": 2840,
+    "publishedAt": "2025-02-11",
     "lecturer": "יושי פרג'ון",
-    "primaryBookSlug": "1-samuel",
-    "seriesSlug": "kinghip-in-1-samuel",
-    "seriesOrder": 1,
+    "primaryBookSlug": "exodus",
     "chapterRefs": [
-      "שמואל א ח"
+      "שמות כד",
+      "שמות כח-כט"
     ],
     "tags": [
-      "מלוכה",
-      "שמואל",
-      "שאול"
+      "משה",
+      "כהונה",
+      "נבואה"
     ],
-    "transcriptExcerpt": "הפרק מציג שלוש עמדות שונות ביחס להקמת המלוכה בישראל."
+    "transcriptExcerpt": "המאמר בוחן את חלוקת התפקידים המיוחדת בין משה לבין אהרן ובניו."
+  },
+  {
+    "slug": "akedat-yitzhak-literary-reading",
+    "title": "עקדת יצחק - קריאה ספרותית",
+    "summary": "עיון ספרותי במבנה הסיפור, בקצב, במתח ובמשמעותו של בראשית כ\"ב.",
+    "source": "YouTube",
+    "sourceUrl": "https://www.youtube.com/",
+    "embedUrl": "https://www.youtube.com/embed/dQw4w9WgXcQ",
+    "contentType": "video",
+    "language": "he",
+    "publishedAt": "2025-05-01",
+    "durationSeconds": 3120,
+    "lecturer": "יושי פרג'ון",
+    "primaryBookSlug": "genesis",
+    "seriesSlug": "genesis-literary-readings",
+    "seriesOrder": 3,
+    "chapterRefs": [
+      "בראשית כב"
+    ],
+    "tags": [
+      "עקדת יצחק",
+      "ספרות המקרא",
+      "אברהם"
+    ],
+    "transcriptExcerpt": "השיעור מדגים כיצד העיכובים והחזרות בונים את המתח בסיפור."
   },
   {
     "slug": "saul-and-david-literary-turn",
@@ -114,27 +136,5 @@
       "ביקורת הנוסח"
     ],
     "transcriptExcerpt": "השיעור עוסק במתח שבין המבנה האלפביתי לבין עדי הנוסח השונים."
-  },
-  {
-    "slug": "moses-priesthood-and-prophecy",
-    "title": "משה, כהונה ונבואה בספר שמות",
-    "summary": "עיון ביחסי הנבואה והכהונה לאור סיפורי משה ובניית המשכן.",
-    "source": "אתר התנ\"ך של הרצוג",
-    "sourceUrl": "https://www.herzog.ac.il/",
-    "contentType": "article",
-    "language": "he",
-    "publishedAt": "2025-02-11",
-    "lecturer": "יושי פרג'ון",
-    "primaryBookSlug": "exodus",
-    "chapterRefs": [
-      "שמות כד",
-      "שמות כח-כט"
-    ],
-    "tags": [
-      "משה",
-      "כהונה",
-      "נבואה"
-    ],
-    "transcriptExcerpt": "המאמר בוחן את חלוקת התפקידים המיוחדת בין משה לבין אהרן ובניו."
   }
 ]
