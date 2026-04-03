@@ -11,6 +11,7 @@ export function SiteHeader() {
           <Link href="/">בית</Link>
           <Link href="/search/">חיפוש</Link>
           <Link href="/about/">אודות</Link>
+          <Link href="/nutmeg/">Nutmeg</Link>
         </nav>
       </div>
     </header>
